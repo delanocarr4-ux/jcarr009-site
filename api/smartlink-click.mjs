@@ -6,6 +6,7 @@ const platforms = [
 ];
 
 const allowedItems = new Map([
+  ['febrero', new Set(['platform-spotify', 'platform-apple-music', 'platform-youtube', 'platform-deezer'])],
   ['todo-es-alegria', new Set(['platform-spotify', 'platform-apple-music', 'platform-youtube', 'platform-deezer'])],
   ['tu-luz-inmensa', new Set(platforms)],
   ['made-in-babel', new Set([

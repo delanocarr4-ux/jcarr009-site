@@ -1,7 +1,8 @@
 {
   "rewrites": [
-    { "source": "/escuchar/made-in-babel", "destination": "/escuchar/made-in-babel.html" },
-    { "source": "/escuchar/tu-luz-inmensa", "destination": "/escuchar/tu-luz-inmensa.html" },
-    { "source": "/escuchar/todo-es-alegria", "destination": "/escuchar/todo-es-alegria.html" }
+    {"source": "/escuchar/made-in-babel", "destination": "/escuchar/made-in-babel.html"},
+    {"source": "/escuchar/tu-luz-inmensa", "destination": "/escuchar/tu-luz-inmensa.html"},
+    {"source": "/escuchar/todo-es-alegria", "destination": "/escuchar/todo-es-alegria.html"},
+    {"source": "/escuchar/febrero", "destination": "/escuchar/febrero.html"}
   ]
 }

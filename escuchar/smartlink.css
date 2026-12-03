@@ -137,3 +137,36 @@ footer { padding: 1.45rem 0 2rem; }
 
 .single-todo-es-alegria::before { background-image: url("/assets/todo-es-alegria.webp"); }
 .release-artist { color: var(--muted); font-weight: 700; margin: -.4rem 0 1rem; }
+
+.single-febrero {
+  --bg: #09070d;
+  --blue: #d4acff;
+  --muted: #e4d6ed;
+  --line: #e6bfff38;
+}
+.single-febrero::before { background-image: url("/assets/febrero.webp"); }
+.single-febrero::after {
+  background: linear-gradient(90deg, #37165be0 0 50%, #09070deb 50% 100%);
+}
+.single-febrero .platforms a, .single-febrero .share-album button { background: #1c1027ef; }
+.single-febrero .platforms a:hover, .single-febrero .platforms a:focus-visible,
+.single-febrero .share-album button:hover { background: #37204b; }
+.anniversary-cover {
+  display: block;
+  width: min(100%, 28rem);
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 1rem 3rem #0008;
+}
+.anniversary-message {
+  max-width: 32rem;
+  margin-inline: auto;
+  padding: clamp(1.15rem, 4vw, 1.8rem);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #170c20e8;
+}
+.anniversary-message p { line-height: 1.7; }
+.anniversary-message .anniversary-signature { margin: 0; color: var(--blue); font-weight: 700; }
