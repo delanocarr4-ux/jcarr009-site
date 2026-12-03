@@ -159,14 +159,25 @@ footer { padding: 1.45rem 0 2rem; }
 .single-febrero .platforms a, .single-febrero .share-album button { background: #1c1027ef; }
 .single-febrero .platforms a:hover, .single-febrero .platforms a:focus-visible,
 .single-febrero .share-album button:hover { background: #37204b; }
+.anniversary-photo {
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  padding: clamp(.65rem, 3vw, 1.1rem);
+  background: #fbf5ee;
+  border: 1px solid #e6d6eb;
+  border-radius: 3px;
+  box-shadow: 0 1rem 3rem #0009, 0 0 1.8rem #b77bde30;
+}
 .anniversary-cover {
   display: block;
-  width: min(100%, 28rem);
+  width: 100%;
   height: auto;
-  margin: 0 auto;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  box-shadow: 0 1rem 3rem #0008;
+}
+.anniversary-photo figcaption {
+  padding: .45rem .15rem .2rem;
+  color: #171317;
+  font: 700 clamp(1.65rem, 6vw, 2.7rem)/1.1 "Caveat", "Segoe Print", cursive;
+  text-align: center;
 }
 .anniversary-message {
   max-width: 32rem;
