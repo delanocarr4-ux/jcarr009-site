@@ -190,3 +190,20 @@ footer { padding: 1.45rem 0 2rem; }
 }
 .anniversary-message p { line-height: 1.7; }
 .anniversary-message .anniversary-signature { margin: 0; color: var(--blue); font-weight: 700; }
+
+.single-febrero footer { padding-bottom: 5.5rem; }
+.anniversary-volume {
+  position: fixed;
+  z-index: 5;
+  right: max(.8rem, env(safe-area-inset-right));
+  bottom: max(.8rem, env(safe-area-inset-bottom));
+  padding: .4rem .65rem;
+  background: #170c20f2;
+  color: #f7efff;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  font-size: .85rem;
+}
+.anniversary-volume:not([hidden]) { display: flex; align-items: center; gap: .55rem; }
+.anniversary-volume input { width: clamp(4rem, 20vw, 6.5rem); min-height: 2rem; accent-color: var(--blue); }
+.anniversary-volume input:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
